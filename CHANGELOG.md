@@ -2,6 +2,17 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.66 (2026-11-28)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed. Vibe Portal 0.5.13 opens the tax
+return card's **View** in the portal's own viewer, as Files from the firm does.
+
+- New: the **Sync** tab has the **Portal uploads** line Intake has: **Fetch uploads now** (no
+  admin password), when this PC last fetched, and how often it fetches.
+- Changed: the help, and the hover text on **Business 8879s can be signed on the portal**, no
+  longer say that signing without an eSignature service's identity questions is the firm's
+  decision (the firm has decided).
+
 ## 0.1.65 (2026-11-28)
 
 Works with Vibe Portal 0.5.9 or later. Signing a business return's Form 8879 on the portal needs
