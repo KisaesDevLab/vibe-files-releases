@@ -2,6 +2,18 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.67 (2026-11-28)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed. Vibe Portal 0.5.14 adds
+**Settings › Texts to clients**: the client notices always texted as well as emailed (a tax
+return delivered and a balance owed start ticked).
+
+- New: when the IRS changes a business e-file authorization, Admin › Portal › Deliveries ›
+  **E-file authorization forms…** can fix it. **Set boxes…** places a form's signature and
+  date boxes by hand on a PDF of it, used on that form whatever its revision (**Use the words**
+  goes back). The built-in forms' words (8879-CORP, 8879-S, 8879-PE, 8879-F) can be changed
+  too; **Built-in words** puts them back.
+
 ## 0.1.66 (2026-11-28)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed. Vibe Portal 0.5.13 opens the tax
