@@ -2,6 +2,21 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.68 (2026-11-28)
+
+Works with Vibe Portal 0.5.9 or later. **Also send by text** needs Vibe Portal 0.5.15 (update the
+portal first); with an older portal the box is not shown. Vibe Portal 0.5.15 also adds
+**Settings › Messages to clients** (the firm's own wording of every email and text, branded client
+emails, and Messages sent with Resend) and makes texts opt-out: clients with a mobile number are
+texted as well as emailed unless they turn texts off on the portal or reply STOP.
+
+- New: **Also send by text** on Deliver…, a service agreement and Balance owed: the notice and its
+  reminders go by text too, even to someone set to email only on the portal's People page (never
+  to someone who turned texts off). It starts as the portal's Texts to clients says and is kept
+  with the item once sent.
+- Changed: the preview of the message sent when someone is given a client uses the portal's new
+  default wording.
+
 ## 0.1.67 (2026-11-28)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed. Vibe Portal 0.5.14 adds
