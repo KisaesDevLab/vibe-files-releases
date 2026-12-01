@@ -2,6 +2,15 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.71 (2026-12-01)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed.
+
+- Changed: **Import letters…** opens on the folder **Letters to import** beside the program
+  (`vibe-files.exe`), makes it if it is not there, and reads it at once: put the letter files
+  there, the same place on every PC. **Choose folder…** still picks any other folder. Installed
+  for all users, the folder is under Program Files and needs an administrator to fill it.
+
 ## 0.1.70 (2026-12-01)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed. Update every PC before importing
