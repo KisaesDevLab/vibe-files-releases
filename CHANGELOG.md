@@ -2,6 +2,47 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.69 (2026-12-01)
+
+Works with Vibe Portal 0.5.9 or later. **Client entries in a letter** and **agreement tiers** need
+Vibe Portal 0.5.17 (update the portal first); with an older portal, Send says so and nothing is
+sent. Everything else here needs no portal update.
+
+- New: **client entries in a letter**. A letter the client signs on the portal can ask them to
+  type a line of text, tick a box or give their initials before signing. In Admin › Portal ›
+  Letter templates press **Insert client entry**, or type a code on a line of its own, such as
+  `{#TP-text:Enter the banker's email}`. The client fills them in under **Before you sign**; the
+  answers print on the signed letter and are listed in the record Intake files. Printed for a
+  paper signature, an entry is an empty box or line. Help: Client entries in a letter.
+- New: **agreement tiers**. An annual service agreement can offer tiers the client chooses from
+  (such as Essentials, Advantage, Concierge), each with a one-time and a monthly price, a
+  Recommended mark and optional add-ons. Make the plan in Admin › Portal › Pricing plans ›
+  **Agreement plans**; in Service agreement… choose **Tiers the client chooses from**. The client
+  chooses, signs the letter made for that tier, then pays. Next year's agreement, one at a time or
+  many at once, starts from the plan of the same name for the new year. Help: Agreement tiers.
+- New: Admin › Portal › **Third parties**, a list of the banks, lenders and others the firm sends
+  documents to. In Send secure link…, **Find a party** fills the recipient, and a recipient typed
+  for the first time can be saved to the list. The client's consent is still ticked for every link.
+- New: Deliver… shows both fee locks as ticks: **Tax return opens only after the fee is paid** and
+  **Form 8879 can be signed only after the fee is paid**. To let the client read the return but
+  hold the signature for payment, leave the first off and the second on. What a new card starts
+  with is set in Admin › Portal › Deliveries.
+- New: Admin › Portal › Deliveries has **A tax return's file name contains** (`tax_return` unless
+  changed). Deliver… starts on the PDF whose file name holds the tax year and those words.
+- New: for a business, the signer's name, **Title**, email and mobile typed in Deliver… or a
+  service agreement are kept in the client's Portal contacts when it is sent, so the next one
+  starts from them.
+- Changed: Deliver…'s **Return type** starts from the client's **Entity type** instead of always
+  1040.
+- Changed: Admin › Portal › Invite from client list has **Import clients CSV…**, which opens the
+  import at the email and cell columns.
+- Fixed: an upload that Intake had filed could stay listed as fetched and not filed. It is now
+  seen as filed sooner, from any PC's Intake, and **Fetch again** waits while Intake is still
+  filing. A row that stays although the file is in the client's folder can be cleared with
+  **Mark as filed…**.
+- Fixed: the red start-up line "Sync: last exchange N days ago" showed on a PC that does not do
+  the syncing. It no longer shows when another computer sent the cabinet to B2 within the week.
+
 ## 0.1.68 (2026-11-28)
 
 Works with Vibe Portal 0.5.9 or later. **Also send by text** needs Vibe Portal 0.5.15 (update the
