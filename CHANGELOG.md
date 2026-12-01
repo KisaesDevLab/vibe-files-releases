@@ -2,6 +2,27 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.72 (2026-12-01)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed. Update every PC before using
+underline in a letter: an older version prints the `++` marks as written.
+
+- Changed: the letter editor (Admin › Portal › Letter templates) is rearranged. Above the page:
+  the formatting buttons, the Insert menus, **Move up**, **Move down** and **Remove** for the
+  block the cursor is in (now tinted on the page), then **Preview…** and **Save**. The letter
+  list has **Find a letter**, **Hide samples**, groups that fold, and scrolls on its own. On the
+  right, **Kind** and **Filed as** are lists to choose from (Filed as: the cabinet's doc types),
+  and return types and services are in columns. The list of field buttons is gone: use
+  **Insert field**.
+- New: **U** underlines the selected words (`++words++` in the text), drawn on the printed
+  letter.
+- New: choosing another letter, a new letter or a copy while the open letter has changes not
+  saved asks first: **Save changes**, **Discard changes** or **Keep editing**. Before, the
+  changes were lost without a word.
+- Fixed: a `*` in a client's or the firm's name (as in "A*Star") made the rest of the paragraph
+  italic on the printed letter. Names and other filled-in values now print exactly as written.
+- Changed: Import letters… has a Cancel button before a folder is read.
+
 ## 0.1.71 (2026-12-01)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed.
