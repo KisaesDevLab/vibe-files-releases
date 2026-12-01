@@ -2,6 +2,24 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.70 (2026-12-01)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed. Update every PC before importing
+letters: an older version does not know a letter can be for individuals or businesses only.
+
+- New: Admin › Portal › Letter templates has **Import letters…**. Choose a folder of letter files
+  and it lists each one: what it is for and whether it is new, updates a letter imported before
+  or has a problem. Tick the letters to import and the sample letters they take the place of;
+  **Preview…** shows one first. Nothing is saved until Import; each letter saved is a new version.
+  A service a letter is for and the cabinet does not have is added. Help: Importing letters.
+- New: a letter can be **Offered to** everyone, individuals only or businesses only (under This
+  letter), so an individual and a business version of the same letter are each offered to the
+  right clients.
+- New: Admin › Portal › To-do templates has **Add starter templates…**: lists of what a client
+  sends for the preparation of a 1040, 1041, 1065, 1120, 1120-S or 990 (documents to upload and
+  questions to answer, none required). Tick the ones you want; they are added to your portal as
+  templates of your own, to edit before sending.
+
 ## 0.1.69 (2026-12-01)
 
 Works with Vibe Portal 0.5.9 or later. **Client entries in a letter** and **agreement tiers** need
