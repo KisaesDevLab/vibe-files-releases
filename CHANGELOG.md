@@ -2,6 +2,31 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.73 (2026-12-01)
+
+Works with Vibe Portal 0.5.9 or later; agreements with tiers need 0.5.17, and 0.5.19 is the one
+to have for them (its payment step lists only the tier the client chose). Update every PC: an
+older version does not know a return or service can be hidden and lists the hidden ones too.
+
+- New: **Admin › Returns and services**: the one list of returns and services that letters,
+  pricing plans and agreements offer. **Hide** takes one off every list without changing a
+  letter or agreement that already names it; **Show hidden** brings it back. **+ Add return…**
+  and **+ Add service…** add the firm's own. **Rename…** changes one of the firm's own in every
+  letter and plan that uses it. **Remove** is offered once nothing uses the name. The ones built
+  in can be hidden, not renamed or removed.
+- New: the Agreement window says which tier the client chose.
+- Changed: **Preview letters…** for an agreement with tiers opens one PDF with every tier's
+  letters, says which pages are each tier's, and has a bookmark for each letter. Before, a
+  viewer opened for each tier and letter.
+- Changed: Deliveries, **Show finished**, also lists anything finished in the last 30 days,
+  whatever its season.
+- Fixed: Agreements for many clients renews an agreement sent **Sign only** as Sign only. It was
+  refused for having no fee.
+- Fixed: Agreements for many clients says a client's tiers in words; it showed $0.00.
+- Fixed: Balance owed: with **Hold the client's files until this is paid** ticked, **Post to
+  portal** was below the window's edge. The window is taller.
+- Fixed: the letter editor's Preview fills in `{Service level}`.
+
 ## 0.1.72 (2026-12-01)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed. Update every PC before using
