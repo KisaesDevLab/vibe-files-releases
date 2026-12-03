@@ -2,6 +2,27 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.74 (2026-12-02)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed. Update every PC: an older
+version prints consents in the smaller type, leaves out a block ticked Tiers or No tiers, and
+does not keep or use the fill-ins typed for a client.
+
+- Changed: a letter filed as a **§7216 consent** prints at 12 point. Other letters stay at
+  10.5 point. Consents run longer; look at one with **Preview…**.
+- New: in the letter editor, under **This block**, a block can be ticked **Tiers** or **No
+  tiers**. In an agreement it then prints only when the client chooses a tier, or only with
+  fixed fees. This lets one agreement say its fee both ways.
+- New: the fill-ins typed for a client under **Fill in for this client** in Service agreement…
+  are kept when the agreement is sent. The next agreement for that client starts with them.
+- Changed: Agreements for many clients uses the fill-ins kept for each client. A client whose
+  letters have a fill-in nothing was typed for before is left out and named, and the others
+  are sent. Before, one such letter stopped the whole run. Only fill-ins typed from this
+  version on are kept, so the first bulk run after updating still leaves those clients out.
+- Changed: a sample consent is offered only for a return or service you have no consent of
+  your own for. **Import letters…** no longer removes a sample consent, and one it removed
+  before is put back once.
+
 ## 0.1.73 (2026-12-01)
 
 Works with Vibe Portal 0.5.9 or later; agreements with tiers need 0.5.17, and 0.5.19 is the one
