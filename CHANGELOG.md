@@ -2,6 +2,20 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.76 (2026-12-03)
+
+Works with Vibe Portal 0.5.9 or later; one-time payments need 0.5.22.
+
+- New: documents can be sent to B2 while a push is running. **Push the selected document now** and
+  **Push the documents shown now** in Browse stay available, and sharing a document or sending a
+  secure link no longer waits for the push. Each send has its own progress and **Stop** on the
+  Sync tab, and Browse says when it is done.
+- Changed: two computers working in the same cabinet folder no longer write B2's list of documents
+  at the same moment. Update every PC.
+- New with Vibe Portal 0.5.22: a payment a client makes by invoice number (**One-time payments**,
+  in the portal's Settings › Payments) is listed under Balances once paid, and its receipt is filed
+  like any other.
+
 ## 0.1.75 (2026-12-03)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed.
