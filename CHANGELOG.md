@@ -2,6 +2,19 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.75 (2026-12-03)
+
+Works with Vibe Portal 0.5.9 or later; no portal update needed.
+
+- Fixed: Intake: **Change…** is beside the client on every row that has one, so a file's client
+  can be changed as often as needed before it is committed. It used to go away once you picked a
+  client or the file's ID matched one.
+- New: Intake: a copy's client can be changed on its row. Before, the copy had to be removed and
+  added again.
+- Changed: the client search in Intake opens ready to type in.
+- Fixed: a new catalog opened by several windows at the same moment could fail to open in one of
+  them.
+
 ## 0.1.74 (2026-12-02)
 
 Works with Vibe Portal 0.5.9 or later; no portal update needed. Update every PC: an older
