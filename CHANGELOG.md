@@ -2,6 +2,20 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.77 (2026-12-03)
+
+Works with Vibe Portal 0.5.9 or later. **Vibe Portal 0.5.23 needs this version to invite people:
+update the portal and every PC the same day.**
+
+- New with Vibe Portal 0.5.23: clients sign in with a PIN they choose. Inviting someone, or
+  approving a request for access, asks for the last 4 of their SSN, which they confirm when they
+  accept. **Invite from client list** reads it from a CSV you choose; only the last 4 digits are
+  read, and they are not saved in Vibe Files. People without one are left out and say so.
+- New with Vibe Portal 0.5.23: **Copy link** in **Send secure link...**, for banks that block the
+  portal's emails. Paste the link into your own email; the code is texted to the mobile number you
+  give, or shown for you to read to them by phone.
+- Changed with Vibe Portal 0.5.23: an invitation with an email and a mobile number goes to both.
+
 ## 0.1.76 (2026-12-03)
 
 Works with Vibe Portal 0.5.9 or later; one-time payments need 0.5.22.
