@@ -2,6 +2,16 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.78 (2026-12-04)
+
+Works with Vibe Portal 0.5.9 or later. Inviting people on Vibe Portal 0.5.23 or later needs 0.1.77
+or this version.
+
+- Changed: **Import clients CSV...** also reads the last 4 of the taxpayer's and spouse's SSNs, under
+  **Portal contacts**. Bulk invites, single invitations for a Taxpayer or Spouse, and approving a
+  request for access all use them. They are not saved: import again after restarting Vibe Files. The
+  separate SSN CSV button on **Invite from client list** is gone.
+
 ## 0.1.77 (2026-12-03)
 
 Works with Vibe Portal 0.5.9 or later. **Vibe Portal 0.5.23 needs this version to invite people:
