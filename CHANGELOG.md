@@ -2,6 +2,20 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.79 (2026-12-06)
+
+Works with Vibe Portal 0.5.9 or later. Best with Vibe Portal 0.5.27, which answers a to-do list sent
+to many clients at once and sends a secure link's email ahead of bulk notices.
+
+- Fixed: resending an invitation made before the portal asked for the last 4 of the SSN failed. It
+  now uses the last 4 from your client CSV when one was imported since Vibe Files opened (Taxpayer
+  and Spouse), or asks for it on that person's line. One failed resend no longer stops the others.
+- Fixed: the last 4 of the SSN must be exactly 4 digits; Vibe Files says so before sending.
+- Changed: sending a to-do list, its reminder, or a secure link waits up to 5 minutes for the
+  portal. If it still runs out of time, Vibe Files says the portal may have done it and to check
+  before sending again; a secure link that may have gone out is kept in the audit trail.
+- Changed: a to-do list now says it is "going to" the people who will be told, not that they were.
+
 ## 0.1.78 (2026-12-04)
 
 Works with Vibe Portal 0.5.9 or later. Inviting people on Vibe Portal 0.5.23 or later needs 0.1.77
