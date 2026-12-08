@@ -2,6 +2,16 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.80 (2026-12-07)
+
+Works with Vibe Portal 0.5.9 or later. The new line below needs Vibe Portal 0.5.30.
+
+- New with Vibe Portal 0.5.30: on the portal, a client can write to the delivery's **Assigned to**
+  person from the card ("Questions or a problem?"), and the message arrives in Vibe Notes. In
+  **Deliver...** and **Service agreement...**, a line under **Assigned to** says who gets those
+  questions, or warns when that person isn't set up in Vibe Notes (the client then chooses from
+  the firm's other staff).
+
 ## 0.1.79 (2026-12-06)
 
 Works with Vibe Portal 0.5.9 or later. Best with Vibe Portal 0.5.27, which answers a to-do list sent
