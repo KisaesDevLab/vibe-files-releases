@@ -2,6 +2,21 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.81 (2026-12-08)
+
+Works with Vibe Portal 0.5.9 or later. Access levels need Vibe Portal 0.5.32.
+
+- New: each client has an **access level** from 1 to 3, set in the client's details. It decides what
+  the client sees of your staff in Portal messages: 1, names and titles; 2, also their email; 3, also
+  their direct line and extension. For a client at level 2 or 3 you can choose the **default
+  contact** picked first when the client writes to the firm. A change goes to the portal at once; if it
+  can't be sent, the client's details say so with **Retry**. **Admin > Portal > Send access levels to
+  Portal** sends every client that has one set. A client you never set a level for keeps what the
+  portal has.
+- Changed: under **Assigned to** in **Deliver...** and **Service agreement...**, the note now warns
+  when the person assigned is no longer on the portal's staff list (the client then chooses who to
+  write to), dims when the delivery or agreement can't be changed, and says when the portal's staff
+  list could not be read instead of showing no one.
 ## 0.1.80 (2026-12-07)
 
 Works with Vibe Portal 0.5.9 or later. The new line below needs Vibe Portal 0.5.30.
