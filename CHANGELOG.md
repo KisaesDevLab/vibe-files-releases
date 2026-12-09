@@ -2,6 +2,24 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.82 (2026-12-09)
+
+Works with Vibe Portal 0.5.9 or later.
+
+- New: **bookmarks in the Viewer**. The strip left of the page switches between **Pages** and
+  **Bookmarks**. Click a bookmark to go to its page; the one for the page you are on is highlighted.
+  A PDF made by **Combine** opens on its bookmarks.
+- New: add a bookmark with **+ Add bookmark for page N**, or right-click a page and choose **Add
+  bookmark here...**. Right-click a bookmark to **Rename** or **Delete** it, or add one under it.
+  Bookmark changes are saved with **Save** (a new version; the old one is kept) or **Save as...**.
+- New: **Auto-bookmark...** reads every page (scans with OCR, if Tesseract is set up), finds the
+  W-2s, 1099s, 1098s, SSA-1099s and K-1s, and proposes a bookmark for each, grouped by kind. Check
+  the list, change any title, untick what you don't want, then **Add**.
+- Changed: a PDF protected only against changes (an owner password, as some brokerage statements
+  are) can now be annotated, flattened, compressed, OCR'd, bookmarked, redacted, split, merged and
+  have its pages changed, as form filling already could. The file is saved without that
+  protection; the previous version keeps it. A PDF that needs a password to open is still refused.
+
 ## 0.1.81 (2026-12-08)
 
 Works with Vibe Portal 0.5.9 or later. Access levels need Vibe Portal 0.5.32.
