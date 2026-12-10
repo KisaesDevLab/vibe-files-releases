@@ -2,6 +2,25 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.83 (2026-12-10)
+
+Works with Vibe Portal 0.5.9 or later. Sending a section 7216 consent for a Form 1040-series return
+needs Vibe Portal 0.5.33.
+
+- New: when you add a bookmark, tick **Suggest a name from the page** and Vibe Files names it from
+  the page's heading (scans are read with OCR, if Tesseract is set up). **Suggest** beside a
+  bookmark's title while renaming does the same. Lines holding an SSN, EIN or account number are
+  never used as a name.
+- New: a letter filed as a section 7216 consent (its doc type is a consent or names 7216) goes to
+  the portal as a consent, in **Deliver...** and **Service agreement...**. For a Form 1040-series
+  return the client may leave it unsigned without holding up the return. A portal older than
+  0.5.33 can't do that, so such a send is refused with a message saying so; untick the consent
+  letter to send the rest.
+- Fixed: **Stop** in **Auto-bookmark...** now also stops OCR of the page it is on, and the
+  summary counts the pages it looked at and the pictures OCR could not read.
+- Fixed: the bookmark name box in **Auto-bookmark...** was too narrow.
+- Fixed: a failure to save your settings showed the wrong message.
+
 ## 0.1.82 (2026-12-09)
 
 Works with Vibe Portal 0.5.9 or later.
