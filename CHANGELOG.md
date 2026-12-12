@@ -2,6 +2,27 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.84 (2026-12-11)
+
+Works with Vibe Portal 0.5.9 or later. Files from staff need Vibe Portal 0.5.35 or later.
+
+- New: **files from staff**. Staff can send files to the office from Vibe Notes with **Send to
+  Intake**, without choosing a client. Each portal fetch brings them into `_Portal inbox` with the
+  client uploads, named `Staff - <Name> - <date sent> - <file name>`. Admin > Portal lists them
+  under **Received lately**, marked "(staff)". A portal older than 0.5.35 sends none.
+- Intake never reads a client from a staff file's name, even when the file name holds a client
+  ID: it asks which client the file belongs to, or proposes one when it recognizes a tax form.
+- When Intake files a staff file into a client folder, the `Staff - <Name> - <date sent> - ` part
+  is dropped and the file keeps its own name (`scan.pdf`), with the standard rules, any rule that
+  uses `{Original}`, and **Original name**. A file of that name already in the folder is handled
+  as usual. Who sent it stays in Admin > Portal and the Intake history.
+- The files in a ZIP staff sent are unsorted: Intake asks which client each one is for and never
+  takes one from the names inside. ZIPs from clients and other ZIPs work as before.
+- Safety: a staff file this PC has claimed but not yet moved into the inbox is moved by the next
+  fetch instead of being taken for another PC's and deleted, and a download that can't be read
+  for a moment (another program holding it, a network hiccup) is kept for the next fetch instead
+  of being deleted.
+
 ## 0.1.83 (2026-12-10)
 
 Works with Vibe Portal 0.5.9 or later. Sending a section 7216 consent for a Form 1040-series return
