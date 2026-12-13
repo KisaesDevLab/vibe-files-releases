@@ -2,6 +2,22 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.86 (2026-12-13)
+
+Works with Vibe Portal 0.5.9 or later. Files from staff need Vibe Portal 0.5.35 or later.
+
+- Faster: indexing a cabinet for the first time on a PC is about 7% faster and uses less memory on
+  a large cabinet.
+- Faster: re-reading a client folder, and the weekly sweep, read the client list and each client
+  folder's `client.json` fewer times, so they make far fewer trips to the cabinet share.
+- Faster: the Intake badge counts the files waiting in the inboxes without asking the share about
+  each file separately.
+- Faster: the portal's 10-minute check reads the catalog again only when something in it changed.
+- Smaller catalog: undo records older than 30 days that can no longer be undone are cut down to a
+  small stub when a cabinet opens. Each Intake folder's last batch stays whole, so **Undo last
+  batch** still works, and imports and merges keep their own Undo until it is used. Undoing a
+  cut-down record says it is too old.
+
 ## 0.1.85 (2026-12-12)
 
 Works with Vibe Portal 0.5.9 or later. Files from staff need Vibe Portal 0.5.35 or later.
