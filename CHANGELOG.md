@@ -2,6 +2,37 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.85 (2026-12-12)
+
+Works with Vibe Portal 0.5.9 or later. Files from staff need Vibe Portal 0.5.35 or later.
+
+- Faster: Vibe Files now opens about a third sooner, and indexing a cabinet for the first time on a
+  PC is about 20% faster. The program file is larger (about 62 MB) as a result.
+- Faster: the audit trail is checked once when a cabinet opens, and only the entries added since the
+  last check; the whole trail is still checked once a week. Before, the whole trail was read twice
+  at every open.
+- Faster: the Sync page and the Browse counts update when something changes, instead of being
+  counted again every few seconds. Vibe Files also notices changes made by its own background work
+  without re-reading the catalog over and over.
+- Faster: **Find documents...** limited to a folder reads an index of the paths instead of every
+  document's name.
+- Faster: **Filter this folder** in Browse waits until you pause typing (about a third of a second)
+  instead of searching after every key.
+- Faster: Admin > Devices and Holds are read once when you open them; press **Refresh** to read them
+  again.
+- Faster: re-reading a client folder skips files that haven't changed, and fingerprints worked out
+  for one PC are written to the client folder so other PCs don't work them out again. Filling in
+  fingerprints no longer adds entries to the undo list.
+- New (off unless you turn it on): Vibe Files can draw its window with the PC's power-saving
+  graphics chip. Set `low_power_gpu = true` under `[look]` in `config.toml`, or set
+  `VIBE_FILES_LOW_POWER_GPU=1`. It is off by default until it has been tried on a Citrix host.
+- Admin > Portal: the timer is now labelled **Fetch uploads every**, since the same fetch also
+  brings in files staff send from Vibe Notes.
+- Fixed: a portal balance missed because its client folder could not be found is copied at the next
+  read, instead of being skipped for good.
+- Fixed: a move that fails after creating its destination folder removes the empty folder again, and
+  a moved folder in another letter case is shown in its new place right away.
+
 ## 0.1.84 (2026-12-11)
 
 Works with Vibe Portal 0.5.9 or later. Files from staff need Vibe Portal 0.5.35 or later.
