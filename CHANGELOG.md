@@ -2,6 +2,27 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.87 (2026-12-15)
+
+Works with Vibe Portal 0.5.9 or later. 1099 packets from Vibe 1099 need a Vibe Portal release with
+app uploads; with an older portal nothing changes.
+
+**Update every PC before Vibe 1099 starts sending packets**, and before ticking the new sharing
+setting: an older Vibe Files on one PC can undo the new Intake rule and the setting for all.
+
+- New: 1099 payer packets from Vibe 1099 arrive in `_Portal inbox` with the client uploads. When the
+  payer's Client ID in Vibe 1099 is a client here, Intake fills in the client; when it is blank or
+  unknown, Intake always asks, even when a client's name is close. Nothing is filed until you press
+  **File**.
+- New: the doc type **1099s issued**, added once when your portal is set up and kept 7 years.
+  Packets are filed in the client's `Payroll` folder for the tax year.
+- New: **Admin > Portal > Share filed 1099 packets with the client's portal people**, off unless
+  you tick it. It shares each packet, once filed, with the client's active portal logins, never with
+  invitations not accepted yet. Admin > Portal says when a packet has waited more than 3 days to be
+  shared.
+- Fixed: a long client name no longer cuts the Client ID out of an uploaded file's name.
+- Help: a new article, "1099 packets from Vibe 1099".
+
 ## 0.1.86 (2026-12-13)
 
 Works with Vibe Portal 0.5.9 or later. Files from staff need Vibe Portal 0.5.35 or later.
