@@ -4,8 +4,8 @@ What changed in each Vibe Files release, newest first. Each section is also the 
 
 ## 0.1.87 (2026-12-15)
 
-Works with Vibe Portal 0.5.9 or later. 1099 packets from Vibe 1099 need a Vibe Portal release with
-app uploads; with an older portal nothing changes.
+Works with Vibe Portal 0.5.9 or later. 1099 packets from Vibe 1099 need Vibe Portal 0.5.37 or
+later; with an older portal nothing changes.
 
 **Update every PC before Vibe 1099 starts sending packets**, and before ticking the new sharing
 setting: an older Vibe Files on one PC can undo the new Intake rule and the setting for all.
