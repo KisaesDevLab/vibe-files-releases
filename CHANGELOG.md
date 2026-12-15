@@ -2,6 +2,26 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.88 (2026-12-15)
+
+Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
+or later.
+
+- New: a 1040's refund or amount owed on the client's delivery card, federal and each state.
+  **Deliver…** reads the amounts from the return and compares the federal one with Form 1040. You
+  check them and tick **I checked these amounts**; without the tick the card shows none. The client
+  sees them as soon as the card is sent, even while the return is locked, with the due date and a
+  link for how to pay. Clear the link and the card says nothing about how to pay.
+- New: a 1099 packet Vibe Files shared by itself comes off the client's portal when its batch is
+  undone, when it is deleted, or when it is moved to another client. A moved packet is not shared
+  with the new client: Vibe Files tells you, and you share it. A packet you shared by hand stays.
+- Fixed: a return replaced on a card before the client could open it no longer appears in the
+  client's files, where it could be opened before the fee was paid.
+- Fixed: **Save changes** on a sent card with an unpaid fee was refused with "The fee: dollars and
+  cents", or set the fee again from today's prices. The fee now stays as it was sent.
+- Fixed: a long notice in Browse wraps, and **Dismiss** stays in sight.
+- Help: a new article on the refund or amount owed; "1099 packets from Vibe 1099" updated.
+
 ## 0.1.87 (2026-12-15)
 
 Works with Vibe Portal 0.5.9 or later. 1099 packets from Vibe 1099 need Vibe Portal 0.5.37 or
