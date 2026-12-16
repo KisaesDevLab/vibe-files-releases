@@ -2,6 +2,29 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.91 (2026-12-16)
+
+Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
+or later.
+
+- New: the **My Files** tab, beside Browse. Add your own folders and drives, such as `U:\` or
+  `S:\CPA`, and work in them as in Windows Explorer: new folder, rename, cut, copy, paste, drag and
+  delete. Each Windows login has its own list, and your Windows permissions apply.
+- There is no Undo in My Files. A file deleted on this PC's drive goes to the Recycle Bin; on a
+  network drive it is deleted for good, after asking.
+- Client files stay safe: the cabinet, and any folder with a client folder in it, cannot be
+  changed from My Files.
+- New: from My Files, **Send to Intake**, **Copy to client** and **Move to client**.
+- New: a PDF in My Files opens in the Viewer and saves back to the same file. No earlier version is
+  kept; you are told before the first save.
+- New: filter a folder, or search everything below it with **Find below**.
+- Changed: every list has the same cleaner look: plain names, a thin line under each row and the
+  selected row in blue. Lists too wide for the window scroll sideways. Intake's list no longer has
+  lines between its columns.
+- New: Browse and My Files remember the width of their left and right panes for each Windows login.
+- Fixed: copying files in Browse after a cut always pastes a copy.
+- Help: a new article, "My Files".
+
 ## 0.1.90 (2026-12-15)
 
 Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
