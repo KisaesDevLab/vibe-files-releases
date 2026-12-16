@@ -2,6 +2,28 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.89 (2026-12-15)
+
+Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
+or later.
+
+- New: invite people while you deliver. **Deliver…** and **Service agreement…** show who of the
+  client is on the portal. Tick someone who is not, type the last 4 of their SSN, and they are
+  invited when the card is sent. Someone who already has a portal login is added at once. A client
+  not on the portal yet is put there for you. It works for tax returns, statements, other documents
+  and agreements.
+- New: **Choose…** beside each signer picks from the client's Portal contacts, portal users and
+  invitations waiting. **+ Add spouse** adds a second signer.
+- New: the federal and state refund or amount owed can be typed on every tax return, not only a
+  1040. Due dates start from the return type; check them for a fiscal year or an extension. Only a
+  1040's amounts are read from its PDF.
+- New: Deliver is as wide as the app and shows the chosen PDF beside the form. Hide it with **»**.
+- Fixed: a signer known only by a mobile number typed with dashes or brackets is now found by the
+  portal.
+- Fixed: Deliver opens at its top, not where you last scrolled.
+- Fixed: the PDF beside Deliver shows a return printed again under the same name.
+- Help: a new article, "Inviting people and picking who signs".
+
 ## 0.1.88 (2026-12-15)
 
 Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
