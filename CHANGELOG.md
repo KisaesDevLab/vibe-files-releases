@@ -2,6 +2,23 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.90 (2026-12-15)
+
+Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
+or later. Update every PC: an older one puts its own sample letters back.
+
+- New: returns not on a calendar year. Choose **Year end** in the client's details; it is December
+  31 until you change it. The tax year is still the year the fiscal year begins: the year ended June
+  30, 2026 is 2025.
+- New: **Year ended** beside Return type in Deliver comes from the client. Change it on one card for
+  a short or final year. The card's title and the due dates follow it; check them.
+- New: letter fields `{Year end}`, `{Next year end}` and `{Due date}`. The sample engagement letters
+  use them. When the due date is not known, the letter asks for it before it can be sent.
+- Fixed: the sample engagement letters for a 1040, a gift return and the FBAR gave a due date one
+  year too early. Letters you saved as your own are not changed: look in them for "April 15" and
+  "December 31".
+- Help: a new article, "Returns not on a calendar year".
+
 ## 0.1.89 (2026-12-15)
 
 Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
