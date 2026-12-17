@@ -2,6 +2,23 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.92 (2026-12-16)
+
+Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
+or later.
+
+- New: remove blank pages from a PDF. In the Viewer, open **Pages…** and click **Find blank pages**.
+  The blank pages are picked and labeled; nothing is deleted until you click **Delete pages**.
+- Pages with only faint marks are labeled and not picked. A page with text, a note, a stamp or a
+  form field is never called blank. Dust, dark edges and punch holes do not count.
+- A client's file keeps its earlier version. A PDF in My Files does not; you are told before the
+  first save.
+- Changed: when Intake asks whose a file is, the suggested client's button shows the ID that client
+  has in the client list, to compare with the ID in the file name.
+- Fixed: Intake no longer says an ID is not in the client list when it is.
+- Fixed: a client with a folder that a CSV import leaves out stays in Intake's client list, without
+  opening Vibe Files again.
+
 ## 0.1.91 (2026-12-16)
 
 Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
