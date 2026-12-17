@@ -16,6 +16,8 @@ or later.
 - Changed: when Intake asks whose a file is, the suggested client's button shows the ID that client
   has in the client list, to compare with the ID in the file name.
 - Fixed: Intake no longer says an ID is not in the client list when it is.
+- Fixed: when several files arrive together, Intake shows them all. Sometimes it showed the first
+  and kept the others behind **Refresh**.
 - Fixed: a client with a folder that a CSV import leaves out stays in Intake's client list, without
   opening Vibe Files again.
 
