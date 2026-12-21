@@ -2,6 +2,33 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.93 (2026-12-21)
+
+Works with Vibe Portal 0.5.9 or later. Update the portal to 0.5.45 first: payment vouchers, the
+question about an officer's signature and a signer's contact need it.
+
+- New: send the payment voucher with an amount owed. In **Deliver…**, under **Refund or amount
+  owed**, each amount owed has a **Voucher** line. When a page of the return looks like Form 1040-V,
+  Form 1041-V or a state's payment voucher, tick it; or turn to any page beside the form and use
+  it. Nothing is included unless you choose it. Only that page is copied. The client opens it from
+  the amount on their card and from their files, even while the return is locked. Leave it off when
+  the tax is paid by direct debit.
+- Changed: whoever signs a card and is not on the portal starts ticked to be invited, a spouse
+  included. Type the last 4 of their SSN, or untick them.
+- New: **Send to client** and **Save changes** ask first when someone who signs will not see the
+  card, and say why. A spouse can still sign on the taxpayer's device with a code.
+- New: when a return changes after the officer signed Form 8879 on the portal, you are asked whether
+  the change needs a new signature, when you save and before **Confirm signed**. Until now the old
+  signature could stay on a corrected return.
+- New: a signer who has not signed yet is listed on a sent card with their email and mobile. Put a
+  missing or wrong one right and press **Save contact**; without one they cannot sign online.
+- Fixed: a sent card opened again said its officer had no email or mobile, and could not be saved.
+- Fixed: when one person to invite is missing the last 4 of their SSN, nobody is invited to a card
+  that then is not sent.
+- An invitation sent with a card says the card is waiting.
+- Help covers how Vibe Portal 0.5.44 signs Form 8879: when no code is asked, how many codes can be
+  sent, and who is told when it is ready.
+
 ## 0.1.92 (2026-12-16)
 
 Works with Vibe Portal 0.5.9 or later. Showing the refund or amount owed needs Vibe Portal 0.5.38
