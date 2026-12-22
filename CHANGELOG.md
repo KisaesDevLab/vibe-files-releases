@@ -2,6 +2,26 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.96 (2026-12-22)
+
+Works with Vibe Portal 0.5.9 or later.
+
+- New: Vibe Files asks one last question before anything goes to a client or someone outside the
+  firm. **Send to client**, **Save** in **Share…**, **Remind now**, **Email the link**, **Send the
+  list** and **Send to clients…** each name who it goes to and what goes out. Press **Yes, send**
+  (or **Yes, share**, **Yes, remind**, **Yes, email the link**), or **Go back** to send nothing.
+- One document is now asked about before it goes to the trash, as two or more already were.
+- Placing a legal hold asks for the admin password when the firm has one, as releasing one does.
+- When the Viewer cannot save over a document filed in the latest Intake batch, the message now
+  names the PC whose batch holds it and points to **Save as…**.
+- A copy of the program folder whose `data` folder belongs to another Windows login says once
+  which data folder it is using.
+- Help: the Admin and admin password pages describe **Open while Admin is locked** and the
+  Portal pages; the Third parties page shows the right file path; a new page, **Asked before
+  anything is sent**.
+- Wording: messages say "1 document", not "1 documents"; Intake's filing summary says "moves on
+  this drive" and "moves to another drive"; stray spaces are gone from three captions.
+
 ## 0.1.95 (2026-12-22)
 
 Works with Vibe Portal 0.5.9 or later. **Send again** needs 0.5.48 or later: update the portal
