@@ -2,6 +2,21 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.94 (2026-12-21)
+
+Works with Vibe Portal 0.5.9 or later. Renamed documents take their new name on the portal with
+0.5.46 or later.
+
+- New: rename a document in the **Browse** list. Select it and press F2, or right-click it and
+  choose **Rename**, type the new name and press Enter. The ending, such as `.pdf`, stays. **Undo
+  last** puts the old name back. A name the folder already has is refused, and what you typed
+  stays to be changed.
+- New: with several documents selected, **Rename…** (or F2) can find and replace text in their
+  names, as well as name them by a pattern. Every new name is shown first.
+- New: a document shared on the portal takes its new name there too, usually within a minute.
+  Clients are not told, and the file is not marked new.
+- Fixed: the **Rename…** window no longer jumps with every letter typed.
+
 ## 0.1.93 (2026-12-21)
 
 Works with Vibe Portal 0.5.9 or later. Update the portal to 0.5.45 first: payment vouchers, the
