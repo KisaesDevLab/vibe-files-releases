@@ -2,6 +2,19 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.95 (2026-12-22)
+
+Works with Vibe Portal 0.5.9 or later. **Send again** needs 0.5.48 or later: update the portal
+first.
+
+- New: **Send again…** in **Deliver…** and **Service agreement…**, for a letter or Form 8879 the
+  client cannot open because the portal no longer has its file. Only that item is sent. Letters
+  already signed stay signed, and the fee and the rest of the card do not change.
+- A letter is made again from its template as it is now, with today's date. Fill in what it asks
+  for and preview it first. Form 8879 is taken from the card's return again.
+- **Admin › Portal › Deliveries** shows **Send again** in **Step waiting** for a client who is
+  stuck this way.
+
 ## 0.1.94 (2026-12-21)
 
 Works with Vibe Portal 0.5.9 or later. Renamed documents take their new name on the portal with
