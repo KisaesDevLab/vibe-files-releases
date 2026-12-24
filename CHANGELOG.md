@@ -2,6 +2,25 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.97 (2026-12-23)
+
+Works with Vibe Portal 0.5.9 or later. The Form 8879 change and **Changed in the last … hours**
+need 0.5.50 or later: update the portal first.
+
+- Form 8879 signed on the portal is done as soon as the officer signs. There is nothing to
+  confirm, and Intake gets one PDF, the signed form. Forms signed by eSignature link or mailed
+  back still have **Confirm signed**.
+- When the return changes after the officer signed, **Does the signature stand?…** under
+  Form 8879 asks whether to keep the signature or have a new one signed.
+- New: **Changed in the last … hours** on **Admin › Portal › Deliveries**. It lists the cards a
+  client did something on, or that had a problem, open and finished, the newest change first,
+  with what changed and when. Type any number of hours from 1 to 720; Vibe Files keeps each
+  person's number.
+- The date box on Form 8879 now takes in a date the tax program printed there, so the portal can
+  cover it with the signing date.
+- **Assigned to** says "Nobody (the portal's default)": the portal's Settings now choose who is
+  told about a card nobody is assigned to.
+
 ## 0.1.96 (2026-12-22)
 
 Works with Vibe Portal 0.5.9 or later.
