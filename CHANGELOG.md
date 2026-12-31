@@ -2,6 +2,29 @@
 
 What changed in each Vibe Files release, newest first. Each section is also the release's notes.
 
+## 0.1.98 (2026-12-31)
+
+- Browse says when the cabinet has folders that are not in it, such as a client folder someone
+  made in Windows Explorer. **Review…** lists them: **Add to Browse…** makes one a client where
+  it is, and **Not a client** leaves it out for the whole office. Vibe Files looks in the
+  background, so nothing waits for it. **Undo last** takes an added client off its folder.
+- **From last year's return…** in To-do lists offers the same PDFs as **Deliver…**: those whose
+  file name holds the tax year and the words set on **Admin › Portal › Deliveries**. For a year
+  with none named so, it offers those named for the return type (1040) or a "return".
+- **Admin › Folder import** leaves a document that has a doc type as it is, and keeps a year
+  someone set. Before, importing again could replace them with guesses from file names.
+  It no longer lists folders marked **Not a client**.
+- **Pages…** in the Viewer opens with no page picked. Only the pages you click or type are
+  extracted, deleted or turned. Before, the page on screen was already picked.
+- **Extract** and **Split into documents** for the same client always save in the same folder as
+  the original PDF. A year typed in **Year** sets the new document's tax year and no longer moves
+  it to another folder. Another client's pages go to that client's `Other` folder, as before.
+- A button that needs pages says so when none is picked.
+- Making a client, from Intake or Browse, no longer stops with "Access is denied" when another
+  computer is reading the client list at that moment. Vibe Files tries again for half a second.
+  The same goes for the other settings files the office shares. If a file still cannot be saved,
+  the message says why in plainer words.
+
 ## 0.1.97 (2026-12-23)
 
 Works with Vibe Portal 0.5.9 or later. The Form 8879 change and **Changed in the last … hours**
